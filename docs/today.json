@@ -1,128 +1,128 @@
 {
-  "as_of": "2026-12-08",
-  "label": "HIGH_VOL",
-  "description": "VIX is elevated and/or term structure is inverted. Ranges are wider and directional days more common \u2014 size accordingly.",
-  "n_days_like_this": 1145,
-  "n_all": 6960,
+  "as_of": "2026-12-09",
+  "label": "COILED",
+  "description": "Recent ranges are compressed vs. the 20-day norm. Volatility clusters \u2014 quiet tape tends to stay quiet near-term, so small-range days are MORE likely, not less. The 'coiled spring' pop is not the base case.",
+  "n_days_like_this": 1134,
+  "n_all": 6961,
   "sample_start": "1999-04-08",
   "features": [
     {
       "key": "range_5_20",
       "name": "5d/20d range ratio",
-      "value": 0.633,
-      "pct_1y": 0.06
+      "value": 0.615,
+      "pct_1y": 0.04
     },
     {
       "key": "prev_range_atr",
       "name": "Yesterday's range (ATR)",
-      "value": 0.362,
-      "pct_1y": 0.03
+      "value": 0.407,
+      "pct_1y": 0.06
     },
     {
       "key": "trend_20_atr",
       "name": "20-day move (ATR)",
-      "value": -0.592,
-      "pct_1y": 0.4
+      "value": -1.538,
+      "pct_1y": 0.27
     },
     {
       "key": "er_10",
       "name": "Efficiency ratio (10d)",
-      "value": 0.268,
-      "pct_1y": 0.55
+      "value": 0.013,
+      "pct_1y": 0.03
     },
     {
       "key": "pos_20d",
       "name": "Position in 20d range",
-      "value": 0.425,
-      "pct_1y": 0.37
+      "value": 0.487,
+      "pct_1y": 0.42
     },
     {
       "key": "vix",
       "name": "VIX (prior close)",
-      "value": 23.26,
-      "pct_1y": 0.87
+      "value": 21.83,
+      "pct_1y": 0.85
     },
     {
       "key": "vix_term",
       "name": "VIX / VIX3M",
-      "value": 0.977,
-      "pct_1y": 0.88
+      "value": 0.957,
+      "pct_1y": 0.83
     },
     {
       "key": "vix_rank_1y",
       "name": "VIX 1y percentile",
-      "value": 0.869,
-      "pct_1y": 0.87
+      "value": 0.849,
+      "pct_1y": 0.85
     },
     {
       "key": "rv5_rv20",
       "name": "Realized vol 5d/20d",
-      "value": 0.661,
-      "pct_1y": 0.2
+      "value": 0.593,
+      "pct_1y": 0.15
     }
   ],
   "base_rates": [
     {
       "key": "out_range_atr",
       "name": "Session range (\u00d7 ATR)",
-      "cond": 1.03,
-      "lo": 1.0,
-      "hi": 1.064,
+      "cond": 0.789,
+      "lo": 0.769,
+      "hi": 0.81,
       "all": 0.934,
       "sig": true,
-      "p25": 0.693,
-      "p75": 1.242,
-      "pts": 853,
-      "pts_all": 774,
-      "pts_p25": 574,
-      "pts_p75": 1029,
-      "usd_p25": 1148,
-      "usd_p75": 2058
+      "p25": 0.554,
+      "p75": 0.951,
+      "pts": 624,
+      "pts_all": 739,
+      "pts_p25": 438,
+      "pts_p75": 752,
+      "usd_p25": 876,
+      "usd_p75": 1504
     },
     {
       "key": "out_eff",
       "name": "Directional efficiency",
-      "cond": 0.489,
-      "lo": 0.473,
-      "hi": 0.504,
+      "cond": 0.478,
+      "lo": 0.462,
+      "hi": 0.493,
       "all": 0.472,
-      "sig": true,
-      "p25": 0.267,
-      "p75": 0.714
+      "sig": false,
+      "p25": 0.25,
+      "p75": 0.695
     },
     {
       "key": "out_trend_day",
       "name": "P(trend day)",
-      "cond": 0.386,
-      "lo": 0.358,
-      "hi": 0.416,
+      "cond": 0.359,
+      "lo": 0.332,
+      "hi": 0.387,
       "all": 0.357,
-      "sig": true
+      "sig": false
     },
     {
       "key": "out_big_range",
       "name": "P(range \u2265 1.3 ATR)",
-      "cond": 0.218,
-      "lo": 0.197,
-      "hi": 0.243,
+      "cond": 0.075,
+      "lo": 0.06,
+      "hi": 0.091,
       "all": 0.153,
       "sig": true
     },
     {
       "key": "out_small_range",
       "name": "P(range \u2264 0.7 ATR)",
-      "cond": 0.261,
-      "lo": 0.235,
-      "hi": 0.286,
+      "cond": 0.473,
+      "lo": 0.444,
+      "hi": 0.502,
       "all": 0.319,
       "sig": true
     },
     {
       "key": "out_gap_filled",
       "name": "P(gap filled)",
-      "cond": 0.668,
-      "lo": 0.641,
-      "hi": 0.694,
+      "cond": 0.646,
+      "lo": 0.617,
+      "hi": 0.673,
       "all": 0.671,
       "sig": false
     }
@@ -147,20 +147,20 @@
   ],
   "label_counts": {
     "NEUTRAL": 3000,
-    "HIGH_VOL": 1145,
+    "HIGH_VOL": 1146,
     "COILED": 1134,
     "STRETCHED": 977,
     "EXPANDED": 704
   },
   "modifier_counts": {
     "BIG_GAP": 810,
-    "EVENT": 1067
+    "EVENT": 1068
   },
   "modifiers": [
     {
       "name": "EVENT",
       "description": "Scheduled macro event today (or FOMC tomorrow). Ranges run modestly wider and small-range days are less common \u2014 real but small (validated on the full 1999+ calendar).",
-      "line": "1067 days like this: range 0.97\u00d7ATR vs 0.93 \u00b7 P(range \u2264 0.7 ATR) 28% vs 32%"
+      "line": "1068 days like this: range 0.97\u00d7ATR vs 0.93 \u00b7 P(range \u2264 0.7 ATR) 28% vs 32%"
     }
   ],
   "gap_known": false,
@@ -169,67 +169,67 @@
   "stale_at_render": false,
   "instrument": "MNQ",
   "dollars_per_point": 2.0,
-  "ndx_level": 26454.2,
-  "atr_points": 828.3,
+  "ndx_level": 26691.4,
+  "atr_points": 791.2,
   "envelope": {
-    "n": 1145,
+    "n": 1134,
     "up": {
       "10": {
-        "atr": 0.079,
-        "pts": 65
+        "atr": 0.042,
+        "pts": 33
       },
       "25": {
-        "atr": 0.205,
-        "pts": 170
+        "atr": 0.129,
+        "pts": 102
       },
       "50": {
-        "atr": 0.417,
-        "pts": 345
+        "atr": 0.287,
+        "pts": 227
       },
       "75": {
-        "atr": 0.714,
-        "pts": 591
+        "atr": 0.531,
+        "pts": 420
       },
       "90": {
-        "atr": 1.021,
-        "pts": 846
+        "atr": 0.8,
+        "pts": 633
       }
     },
     "dn": {
       "10": {
-        "atr": 0.078,
-        "pts": 64
+        "atr": 0.056,
+        "pts": 45
       },
       "25": {
-        "atr": 0.162,
-        "pts": 135
+        "atr": 0.154,
+        "pts": 122
       },
       "50": {
-        "atr": 0.395,
-        "pts": 327
+        "atr": 0.321,
+        "pts": 254
       },
       "75": {
-        "atr": 0.715,
-        "pts": 592
+        "atr": 0.586,
+        "pts": 464
       },
       "90": {
-        "atr": 1.127,
-        "pts": 933
+        "atr": 0.943,
+        "pts": 746
       }
     },
-    "close_up_pct": 52.0,
-    "close_up_lo": 49.1,
-    "close_up_hi": 54.8,
-    "big_range_today": 22,
+    "close_up_pct": 50.3,
+    "close_up_lo": 47.4,
+    "close_up_hi": 53.0,
+    "big_range_today": 7,
     "big_range_all": 15,
     "big_material": true,
-    "size_today_pts": 853,
-    "size_all_pts": 774,
-    "size_today_atr": 1.03,
+    "size_today_pts": 624,
+    "size_all_pts": 739,
+    "size_today_atr": 0.79,
     "size_all_atr": 0.93,
     "size_material": true,
-    "size_p25_pts": 574,
-    "size_p75_pts": 1029,
+    "size_p25_pts": 438,
+    "size_p75_pts": 753,
     "materiality_floor": 0.05,
     "gap": null,
     "slider": {
@@ -303,51 +303,51 @@
         100.0,
         100.0,
         100.0,
+        100.0,
         99.9,
         99.9,
         99.8,
-        99.8,
-        99.7,
-        99.7,
-        99.7,
-        99.7,
         99.7,
         99.6,
-        99.6,
+        99.4,
         99.3,
-        99.2,
-        99.0,
-        98.8,
-        98.5,
-        98.1,
-        97.7,
+        98.9,
+        98.3,
+        97.9,
         97.4,
-        96.7,
-        96.1,
-        95.5,
-        94.7,
-        94.1,
+        96.6,
+        95.6,
+        94.5,
+        93.8,
         93.0,
-        92.4,
-        91.8,
-        91.3,
-        90.3,
-        89.3,
-        88.4,
+        91.9,
+        91.0,
+        89.2,
         87.1,
-        86.3,
-        85.6,
-        84.5,
-        83.1,
-        81.9,
-        80.7,
-        79.7,
-        78.7,
-        76.8,
-        75.3,
-        73.9,
-        72.5,
-        70.8
+        85.8,
+        83.7,
+        82.3,
+        80.4,
+        79.0,
+        77.5,
+        76.4,
+        74.7,
+        71.6,
+        69.4,
+        67.3,
+        65.3,
+        63.8,
+        61.6,
+        60.2,
+        58.2,
+        56.5,
+        55.2,
+        53.4,
+        51.9,
+        50.1,
+        48.4,
+        46.6,
+        45.5
       ],
       "all": [
         100.0,
@@ -366,7 +366,6 @@
         99.9,
         99.9,
         99.9,
-        99.9,
         99.8,
         99.7,
         99.7,
@@ -374,50 +373,44 @@
         99.4,
         99.2,
         99.0,
-        98.8,
-        98.5,
-        98.1,
-        97.8,
-        97.3,
-        96.7,
-        95.9,
-        95.4,
-        94.6,
-        93.7,
-        92.7,
-        91.7,
-        90.8,
-        89.8,
+        98.7,
+        98.4,
+        98.0,
+        97.6,
+        97.0,
+        96.2,
+        95.7,
+        94.9,
+        93.9,
+        93.0,
+        91.9,
+        91.0,
+        89.9,
         88.8,
         87.7,
         86.5,
-        85.3,
-        83.9,
-        82.4,
-        81.0,
-        79.3,
-        78.0,
-        76.6,
-        75.3,
-        73.8,
-        72.3,
-        71.0,
-        69.6,
-        68.1,
-        66.5,
-        64.9
+        85.2,
+        83.7,
+        82.2,
+        80.6,
+        79.0,
+        77.7,
+        76.2,
+        74.7,
+        73.1,
+        71.7,
+        70.4,
+        68.9,
+        67.1,
+        65.5,
+        64.1,
+        62.4,
+        60.9
       ]
     }
   },
   "chart": {
     "candles": [
-      {
-        "date": "2026-10-26",
-        "open": 707.0599975585938,
-        "high": 715.25,
-        "low": 705.5800170898438,
-        "close": 712.2000122070312
-      },
       {
         "date": "2026-10-27",
         "open": 715.1199951171875,
@@ -620,23 +613,30 @@
         "high": 648.6599731445312,
         "low": 641.280029296875,
         "close": 644.1599731445312
+      },
+      {
+        "date": "2026-12-08",
+        "open": 646.22998046875,
+        "high": 652.1799926757812,
+        "low": 643.969970703125,
+        "close": 649.72998046875
       }
     ],
-    "anchor": 644.1599731445312,
-    "proj_date": "2026-12-08",
+    "anchor": 649.72998046875,
+    "proj_date": "2026-12-09",
     "proj_up": {
-      "10": 645.7468893081592,
-      "25": 648.2931264876709,
-      "50": 652.5614824135498,
-      "75": 658.5613042982835,
-      "90": 664.7579726791753
+      "10": 650.542084015077,
+      "25": 652.2212008733682,
+      "50": 655.2525784216004,
+      "75": 659.9651328956247,
+      "90": 665.1474537542082
     },
     "proj_dn": {
-      "10": 642.594705753393,
-      "25": 640.8826764428476,
-      "50": 636.1936122726029,
-      "75": 629.7378879741932,
-      "90": 621.4293178276837
+      "10": 648.6424501721787,
+      "25": 646.7548926319243,
+      "50": 643.5562208640181,
+      "75": 638.4381224020441,
+      "90": 631.5589601814476
     }
   }
 }
